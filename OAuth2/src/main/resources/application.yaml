@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: OAuth2
+
+  security:
+    user:
+      name: user
+      password: pass@123
+
+#  GitHub OAuth2 Configuration
+
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: ${GITHUB_CLIENT_ID}
+            client-secret: ${GITHUB_CLIENT_SECRET}
+            scope: read:user, user:email
+
+#  Google OAuth2 Configuration
+          google:
+            client-id: ${GOOGLE_CLIENT_ID}
+            client-secret: ${GOOGLE_CLIENT_SECRET}
